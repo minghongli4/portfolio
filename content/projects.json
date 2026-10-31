@@ -1,0 +1,459 @@
+[
+  {
+    "slug": "tym",
+    "name": "TYM Bus",
+    "tag": "HMI · Mobility",
+    "summary": "An intuitive foundation for electric bus infotainment.",
+    "headline": "An intuitive foundation for electric bus infotainment.",
+    "cover": "assets/TYM-Bus/Frame 1.png",
+    "category": "product",
+    "section_title": "Clarity in the driver’s seat.",
+    "challenge_title": "Organize a complex onboard system.",
+    "approach_title": "A UX foundation built for collaboration.",
+    "outcome_label": "DESIGN OUTPUT",
+    "overview": "This project presents an overview of a research-driven UX design approach for an electric bus infotainment system, covering benchmarking, information structuring, wireframing, and cross-functional collaboration with engineering teams.",
+    "brief": "This project was initiated based on a client brief requesting a new infotainment system for an electric bus platform.\nThe UX scope included requirement analysis, competitive benchmarking, information structure design, and interaction flow definition, with the outcome supporting UI design, engineering development, and client review.",
+    "solution": "My UX scope covered requirement analysis, competitive benchmarking, information architecture, and interaction flow definition. I developed wireframes and worked across UX, UI, engineering, and project management to connect daily operational needs with implementation requirements.",
+    "meta": [
+      [
+        "Role",
+        "UX Designer"
+      ],
+      [
+        "Timeline",
+        "2025"
+      ],
+      [
+        "Company",
+        "AUO, TYM"
+      ],
+      [
+        "Team",
+        "UX, UI, RD, PM"
+      ]
+    ],
+    "year": "2025",
+    "images": [
+      "assets/TYM-Bus/Frame 2.png",
+      "assets/TYM-Bus/Frame 3.png",
+      "assets/TYM-Bus/Frame 11.png",
+      "assets/TYM-Bus/Frame 13.png",
+      "assets/TYM-Bus/Frame 14.png",
+      "assets/TYM-Bus/Frame 15.png",
+      "assets/TYM-Bus/Frame 16.png",
+      "assets/TYM-Bus/Frame 20.png",
+      "assets/TYM-Bus/tym-flow.png",
+      "assets/TYM-Bus/Frame out.png"
+    ],
+    "outcome": "Information architecture, interaction flows, and UX wireframes to support UI design, engineering development, and client review."
+  },
+  {
+    "slug": "dual-side",
+    "name": "Dual-Side Display",
+    "tag": "HMI · Aviation",
+    "summary": "One display. Two perspectives. A more considered cabin experience.",
+    "headline": "One display. Two perspectives. A more considered cabin experience.",
+    "cover": "assets/Dual-Side/Dual Side-cover.jpg",
+    "category": "product",
+    "section_title": "A shared surface. Independent experiences.",
+    "challenge_title": "Connect crew and passenger without interrupting the cabin.",
+    "approach_title": "Designing across software and hardware.",
+    "outcome_label": "EXHIBITED",
+    "overview": "Exhibited at Touch Taiwan 2025 — presented as a key example of AUO’s luxury adaptive display technology for aviation and smart mobility.",
+    "brief": "The Dual-Side Display is an interactive Micro LED panel designed for first-class airplane cabins, allowing flight attendants and passengers to share one physical screen with two independent viewing sides. It enables silent, synchronized service interactions while maintaining privacy and luxury. The product was showcased at Touch Taiwan 2025 as part of AUO’s next-generation adaptive display lineup.",
+    "solution": "I was responsible for the UX design and hardware-software integration—defining the dual-user experience, mapping crew-to-passenger flows, and directing interface logic, optical testing, and demo preparation for the Touch Taiwan 2025 exhibition.",
+    "meta": [
+      [
+        "Role",
+        "UX/UI Designer"
+      ],
+      [
+        "Timeline",
+        "2025"
+      ],
+      [
+        "Company",
+        "AUO"
+      ],
+      [
+        "Team",
+        "HMI, ID, RD, PM"
+      ]
+    ],
+    "year": "2025",
+    "images": [
+      "assets/Dual-Side/Dual-Side-2.jpg",
+      "assets/Dual-Side/Dual-Side-3.jpg",
+      "assets/Dual-Side/Dual-Side-4.jpg"
+    ],
+    "outcome": "Showcased at Touch Taiwan 2025 as part of AUO’s adaptive display lineup."
+  },
+  {
+    "slug": "evoke",
+    "name": "BBC Evoke",
+    "tag": "D&AD New Blood · Content discovery",
+    "summary": "Connecting everyday surroundings with relevant BBC content.",
+    "headline": "Connecting everyday surroundings with relevant BBC content.",
+    "cover": "assets/BBC_Evoke/bbc-evoke-hero.jpeg",
+    "category": "product",
+    "section_title": "Content that meets you where you are.",
+    "challenge_title": "Fit the BBC into everyday life.",
+    "approach_title": "Making context part of discovery.",
+    "outcome_label": "RECOGNITION",
+    "overview": "BBC Evoke is an award-winning design project that takes users real time audio and video surroundings and curates unique BBC content that is suited to their current environment.",
+    "brief": "The challenge is to Design a new customer experience or service to help the BBC’s audiences fit the BBC services into their daily lives, tailored and optimised to where they are and the device they are using.",
+    "solution": "Working with Oliver Meredith, I helped develop a concept that uses real-time audio and visual surroundings to recommend relevant BBC content. Object recognition connects the audience’s immediate environment with content discovery.",
+    "meta": [
+      [
+        "Role",
+        "UX/UI Designer"
+      ],
+      [
+        "Timeline",
+        "2021"
+      ],
+      [
+        "Organisation",
+        "Ravensbourne"
+      ],
+      [
+        "Member",
+        "Oliver Meredith"
+      ]
+    ],
+    "year": "2021",
+    "images": [
+      "assets/BBC_Evoke/bbc-evoke-1 – 1.png",
+      "assets/BBC_Evoke/bbc-evoke-1 – 2.png",
+      "assets/BBC_Evoke/bbc-evoke-1 – 3.png",
+      "assets/BBC_Evoke/bbc-evoke-1 – 4.png",
+      "assets/BBC_Evoke/bbc-evoke-1 – 5.png",
+      "assets/BBC_Evoke/bbc-evoke-1 – 7.png",
+      "assets/BBC_Evoke/bbc-evoke-1 – 6.png",
+      "assets/BBC_Evoke/bbc-evoke-1 – 8.png"
+    ],
+    "outcome": "D&AD New Blood Award 2021. Created with Oliver Meredith at Ravensbourne."
+  },
+  {
+    "slug": "dedprz",
+    "name": "DEDPRZ",
+    "tag": "Web · Digital assets",
+    "summary": "A distinctive brand experience and clearer staking flows.",
+    "headline": "A distinctive brand experience and clearer staking flows.",
+    "cover": "assets/DEDPRZ/DEDPRZ - 1.jpg",
+    "category": "product",
+    "section_title": "The project at a glance.",
+    "challenge_title": "Start with the human need.",
+    "approach_title": "From intent to interaction.",
+    "outcome_label": "DESIGN OUTPUT",
+    "overview": "I designed the landing page and cryptocurrency staking interface for DEDPRZ, aligning both with the client’s requirements and brand identity.",
+    "brief": "DEDPRZ needed a landing page for brand introduction and an asset management page to help users track and manage their holdings.",
+    "solution": "I designed the landing page and asset management interface, connecting brand introduction with staking and holdings workflows. I collaborated with graphic designers and developers to bring the experience together.",
+    "meta": [
+      [
+        "Role",
+        "UX/UI Designer"
+      ],
+      [
+        "Timeline",
+        "2024"
+      ],
+      [
+        "Company",
+        "DEDPRZ"
+      ],
+      [
+        "Team",
+        "Graphic Design, Developers"
+      ]
+    ],
+    "year": "2024",
+    "images": [
+      "assets/DEDPRZ/DEDPRZ - 2.jpg",
+      "assets/DEDPRZ/DEDPRZ - 3.jpg",
+      "assets/DEDPRZ/DEDPRZ - 4.jpg",
+      "assets/DEDPRZ/DEDPRZ - 5.jpg",
+      "assets/DEDPRZ/DEDPRZ - 6.jpg",
+      "assets/DEDPRZ/DEDPRZ - 7.jpg",
+      "assets/DEDPRZ/DEDPRZ - 8.jpg",
+      "assets/DEDPRZ/DEDPRZ - 9.jpg",
+      "assets/DEDPRZ/DEDPRZ - 10.jpg",
+      "assets/DEDPRZ/DEDPRZ - 11.jpg"
+    ],
+    "outcome": "Landing page and cryptocurrency staking interface, aligned with the brand and client requirements."
+  },
+  {
+    "slug": "hearthtale",
+    "name": "HearthTale",
+    "tag": "App · Storytelling",
+    "summary": "Stories that grow with the people who read them.",
+    "headline": "Stories that grow with the people who read them.",
+    "cover": "assets/HearthTale/ht-1.png",
+    "category": "product",
+    "section_title": "The project at a glance.",
+    "challenge_title": "Start with the human need.",
+    "approach_title": "From intent to interaction.",
+    "outcome_label": "DESIGN OUTPUT",
+    "overview": "HearthTale is a collaborative storytelling app that lets anyone write an original story—and invites others to continue the tale with their own sequels.",
+    "brief": "Reimagine storytelling as an interactive space where readers and writers inspire one another, and the community can continue a story with new chapters.",
+    "solution": "My goal was to bring this concept to life end-to-end—ideating the core experience, defining user journeys, creating wireframes, designing the UI, and building an interactive prototype. I also collaborated closely with a developer to turn the idea into a functional app.",
+    "meta": [
+      [
+        "Role",
+        "UX/UI Designer"
+      ],
+      [
+        "Timeline",
+        "2021"
+      ],
+      [
+        "Organisation",
+        "Ravensbourne University"
+      ],
+      [
+        "Team",
+        "SEEDS"
+      ]
+    ],
+    "year": "2021",
+    "images": [
+      "assets/HearthTale/ht-2.png",
+      "assets/HearthTale/ht-3.png",
+      "assets/HearthTale/ht-4.png",
+      "assets/HearthTale/ht-5.png",
+      "assets/HearthTale/ht-6.png",
+      "assets/HearthTale/ht-7.png"
+    ],
+    "outcome": "User journeys, wireframes, interface design, an interactive prototype, and collaboration with a developer on a functional app."
+  },
+  {
+    "slug": "diahealth",
+    "name": "DiaHealth",
+    "tag": "HCI · Healthcare",
+    "summary": "Helping people with diabetes stay connected to their care.",
+    "headline": "Helping people with diabetes stay connected to their care.",
+    "cover": "assets/DiaHealth/DiaHealth-1.jpg",
+    "category": "research",
+    "section_title": "The project at a glance.",
+    "challenge_title": "Start with the human need.",
+    "approach_title": "From intent to interaction.",
+    "outcome_label": "DESIGN OUTPUT",
+    "overview": "DiaHealth supports diabetic users by simplifying appointment management and providing accessible health information.",
+    "brief": "Design a digital application to support trusted communication and sharing of patient- generated data. For service to collect and share health data at routine consultation. Envision an app that enables the monitoring of service users’ wellbeing and quality of life in between consultations.",
+    "solution": "I conducted extensive research and interviewed individuals living with diabetes. Using the insights gathered from these interactions and careful data analysis, I created DiaHealth—a user-friendly digital application designed to help people with diabetes manage their appointments and access essential health information easily.",
+    "meta": [
+      [
+        "Role",
+        "UX/UI Designer"
+      ],
+      [
+        "Timeline",
+        "2023"
+      ],
+      [
+        "Organisation",
+        "Newcastle University"
+      ],
+      [
+        "Team",
+        "NCL Open Lab"
+      ]
+    ],
+    "year": "2023",
+    "images": [
+      "assets/DiaHealth/DiaHealth-2.jpg",
+      "assets/DiaHealth/DiaHealth-3.jpg",
+      "assets/DiaHealth/DiaHealth-4.jpg",
+      "assets/DiaHealth/DiaHealth-5.jpg",
+      "assets/DiaHealth/DiaHealth-6.jpg",
+      "assets/DiaHealth/DiaHealth-7.jpg",
+      "assets/DiaHealth/DiaHealth-8.jpg",
+      "assets/DiaHealth/DiaHealth-9.jpg",
+      "assets/DiaHealth/DiaHealth-10.jpg",
+      "assets/DiaHealth/DiaHealth-11.jpg",
+      "assets/DiaHealth/DiaHealth-12.jpg",
+      "assets/DiaHealth/DiaHealth-13.jpg"
+    ],
+    "outcome": "A research-led application design supporting appointment management and access to health information."
+  },
+  {
+    "slug": "goshare",
+    "name": "GoShare",
+    "tag": "HCI · Sustainability",
+    "summary": "Making smaller portions and shared groceries part of student life.",
+    "headline": "Making smaller portions and shared groceries part of student life.",
+    "cover": "assets/GoShare/goshare-cover.jpg",
+    "category": "research",
+    "section_title": "The project at a glance.",
+    "challenge_title": "Start with the human need.",
+    "approach_title": "From intent to interaction.",
+    "outcome_label": "DESIGN OUTPUT",
+    "overview": "We’ve designed an app that helps reduce food waste by allowing users to split grocery items into smaller, shareable portions.",
+    "brief": "Design a social and technical intervention that helps users meaningfully and responsibly collect data from other people and / or their local environment, for the purposes of living well together.",
+    "solution": "My team designed an app for students to buy groceries in quantities suitable for an individual and share extra groceries with the machine to gain points back. The user could use these points to purchase groceries from the machine.",
+    "meta": [
+      [
+        "Role",
+        "UX/UI Designer"
+      ],
+      [
+        "Timeline",
+        "2023"
+      ],
+      [
+        "Organisation",
+        "Newcastle University"
+      ],
+      [
+        "Team",
+        "NCL Open Lab"
+      ]
+    ],
+    "year": "2023",
+    "images": [
+      "assets/GoShare/goshare-2.jpg",
+      "assets/GoShare/goshare-3.jpg",
+      "assets/GoShare/goshare-4.jpg",
+      "assets/GoShare/goshare-5.jpg",
+      "assets/GoShare/goshare-6.jpg",
+      "assets/GoShare/goshare-7.jpg",
+      "assets/GoShare/goshare-8.jpg",
+      "assets/GoShare/goshare-9.jpg",
+      "assets/GoShare/goshare-10.jpg",
+      "assets/GoShare/goshare-11.jpg",
+      "assets/GoShare/goshare-12.jpg",
+      "assets/GoShare/goshare-13.jpg",
+      "assets/GoShare/goshare-14.jpg"
+    ],
+    "outcome": "A team-designed app concept connecting individual grocery portions, sharing, and a points-based exchange."
+  },
+  {
+    "slug": "foodchains",
+    "name": "FoodChains",
+    "tag": "Physical computing · Play",
+    "summary": "Taking curiosity outdoors, then bringing it into play.",
+    "headline": "Taking curiosity outdoors, then bringing it into play.",
+    "cover": "assets/FoodChain/1.jpg",
+    "category": "research",
+    "section_title": "The project at a glance.",
+    "challenge_title": "Start with the human need.",
+    "approach_title": "From intent to interaction.",
+    "outcome_label": "DESIGN OUTPUT",
+    "overview": "We created a Raspberry Pi–powered interactive board game and app where children can explore nature, catch animal and plant characters, and bring them into the physical game world.",
+    "brief": "Design a social and technical intervention that helps users meaningfully and responsibly collect data from others and / or their local environment to live well together.",
+    "solution": "My team developed FoodChains, a card-collection game where children collect cards by going out into nature and recording nature species. Cards can be used to play the FoodChain board game, encouraging social interactions among peers.",
+    "meta": [
+      [
+        "Role",
+        "UX/UI Designer"
+      ],
+      [
+        "Timeline",
+        "2023"
+      ],
+      [
+        "Organisation",
+        "Newcastle University"
+      ],
+      [
+        "Team",
+        "NCL Open Lab"
+      ]
+    ],
+    "year": "2023",
+    "images": [
+      "assets/FoodChain/2.jpg",
+      "assets/FoodChain/3.jpg",
+      "assets/FoodChain/4.jpg",
+      "assets/FoodChain/5.jpg",
+      "assets/FoodChain/6.jpg",
+      "assets/FoodChain/7.jpg",
+      "assets/FoodChain/8.jpg",
+      "assets/FoodChain/9.jpg",
+      "assets/FoodChain/10.jpg",
+      "assets/FoodChain/11.jpg",
+      "assets/FoodChain/12.jpg",
+      "assets/FoodChain/13.jpg",
+      "assets/FoodChain/14.jpg",
+      "assets/FoodChain/15.jpg",
+      "assets/FoodChain/16.jpg",
+      "assets/FoodChain/17.jpg",
+      "assets/FoodChain/18.jpg",
+      "assets/FoodChain/19.jpg"
+    ],
+    "outcome": "A Raspberry Pi–powered interactive board game and companion app connecting outdoor exploration with social play."
+  },
+  {
+    "slug": "lapse",
+    "name": "Lapse",
+    "tag": "Interaction · Digital wellbeing",
+    "summary": "A moment to pause before misinformation travels further.",
+    "headline": "A moment to pause before misinformation travels further.",
+    "cover": "assets/Lapse/lapse-hero.png",
+    "category": "research",
+    "section_title": "The project at a glance.",
+    "challenge_title": "Start with the human need.",
+    "approach_title": "From intent to interaction.",
+    "outcome_label": "DESIGN OUTPUT",
+    "overview": "Lapse explores interaction patterns that encourage people to pause and think before sharing content on social media.",
+    "brief": "Misinformation has become a huge problem on social media platforms, the challenge is to to design a new outcome that is different to the current solutions.",
+    "solution": "I designed a system that asks people to pause and think before sharing. The concept explores two approaches: queuing content, and replying before sharing.",
+    "meta": [
+      [
+        "Focus",
+        "Social media"
+      ],
+      [
+        "Discipline",
+        "Interaction design"
+      ]
+    ],
+    "year": "Exploration",
+    "images": [
+      "assets/Lapse/lapse-1 – 1.png",
+      "assets/Lapse/lapse-1 – 2.png",
+      "assets/Lapse/lapse-1 – 6.png",
+      "assets/Lapse/lapse-1 - 4.jpg"
+    ],
+    "outcome": "Two proposed interaction patterns: queuing, and reply-and-share."
+  },
+  {
+    "slug": "faceicog",
+    "name": "Face Incognito",
+    "tag": "AR · Creative exploration",
+    "summary": "Exploring identity and privacy through augmented reality.",
+    "headline": "Exploring identity and privacy through augmented reality.",
+    "cover": "assets/FaceIcog/faceicog-1.png",
+    "category": "research",
+    "section_title": "The project at a glance.",
+    "challenge_title": "Start with the human need.",
+    "approach_title": "From intent to interaction.",
+    "outcome_label": "DESIGN OUTPUT",
+    "meta": [
+      [
+        "Focus",
+        "Augmented reality"
+      ],
+      [
+        "Tool",
+        "Unity"
+      ]
+    ],
+    "overview": "Face Incognito is an augmented reality exploration of identity and privacy, using face masks built in Unity.",
+    "brief": "Explore how digital masks can change the way we present ourselves and experience privacy.",
+    "solution": "I explored face-mask interactions in Unity, bringing identity and privacy into an interactive AR experience.",
+    "images": [
+      "assets/FaceIcog/faceicog – 10.png",
+      "assets/FaceIcog/faceicog – 2.png",
+      "assets/FaceIcog/faceicog – 3.png",
+      "assets/FaceIcog/faceicog – 4.png",
+      "assets/FaceIcog/faceicog – 5.png",
+      "assets/FaceIcog/faceicog – 6.png",
+      "assets/FaceIcog/faceicog – 7.png",
+      "assets/FaceIcog/faceicog – 8.png",
+      "assets/FaceIcog/faceicog – 9.png",
+      "assets/FaceIcog/faceicog-1.png"
+    ],
+    "outcome": "An exploration of Unity AR face masks, identity, and privacy."
+  }
+]
