@@ -4,7 +4,7 @@ Recruiter-focused portfolio with ten case studies, original project imagery, res
 
 ## Where is the main file?
 
-**`public/index.html` is the website homepage.** Firebase serves the `public` directory. The root `index.html` only redirects to it for local browsing; edit or regenerate the public files.
+**`public/index.html` is the website homepage.** Firebase serves the `public` directory. Edit or regenerate the public files.
 
 ## Preview
 

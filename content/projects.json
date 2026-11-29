@@ -1,5 +1,52 @@
 [
   {
+    "slug": "china-commercial-truck",
+    "name": "China Commercial Truck",
+    "tag": "HMI · Commercial vehicles",
+    "year": "Design study",
+    "category": "product",
+    "summary": "Shared cockpit architecture for commercial vehicles",
+    "headline": "Shared cockpit architecture for commercial vehicles",
+    "cover": "assets/previews/china-commercial-truck.jpg",
+    "overview": "A shared instrument cluster and center information display (CID) architecture for five vehicle types, with detailed wireframes for an electric bus and a diesel truck.",
+    "brief": "Bus drivers need to check door-area activity before leaving a stop. Truck drivers need to notice a low-urea warning and understand what to check once parked. The challenge was to support both tasks while keeping essential driving information predictable.",
+    "solution": "As the sole designer for specification mapping and cockpit UX, I mapped requirements, defined the information architecture, designed the cluster and CID wireframes, and specified interactions for SCR, climate controls, and door cameras.",
+    "outcome_label": "Design proposal",
+    "outcome": "The proposal defines a shared cockpit layout and vehicle-specific modules. Driver testing and hardware validation are outside the evidence shown. Camera hold duration, return prompts, and behavior when a door reopens remain to be validated.",
+    "captions": [
+      "Project scope: specification mapping for five vehicle types, with detailed bus and truck wireframes.",
+      "Before departure, the bus CID shows door-area views. The diesel-truck cluster example shows a low-urea alert while parked.",
+      "Speed stays in the center. The right-side module shows battery and range on the electric bus, and diesel fuel and urea on the truck.",
+      "The cluster summarizes low urea while the CID provides details for review when parked. Low level and system faults need distinct treatment. The vehicle manufacturer still needs to confirm alert thresholds and required actions.",
+      "Both vehicles share a climate control bar. The bus exposes driver and passenger zones, while the truck shows remote preconditioning status. Setting continuity, manual override and synchronization remain open.",
+      "A door event opens the relevant camera view. After closing, the CID briefly retains the view and signals the upcoming return so the driver can finish checking the door area.",
+      "Next step: check whether drivers understand the return prompt and have enough time to inspect the door area."
+    ],
+    "images": [
+      "assets/china-commercial-truck/board-02.jpg",
+      "assets/china-commercial-truck/board-03.jpg",
+      "assets/china-commercial-truck/board-04.jpg",
+      "assets/china-commercial-truck/board-05.jpg",
+      "assets/china-commercial-truck/board-06.jpg",
+      "assets/china-commercial-truck/board-07.jpg",
+      "assets/china-commercial-truck/board-08.jpg"
+    ],
+    "meta": [
+      [
+        "Role",
+        "Sole designer for cockpit UX"
+      ],
+      [
+        "Scope",
+        "Five vehicle types"
+      ],
+      [
+        "Deliverable",
+        "Cluster and CID wireframes"
+      ]
+    ]
+  },
+  {
     "slug": "tym",
     "name": "TYM Bus",
     "tag": "HMI · Mobility",

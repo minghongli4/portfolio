@@ -2,7 +2,6 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit,unquote
 import sys
-import subprocess
 root=Path(__file__).resolve().parents[1]/'public'
 class Page(HTMLParser):
  def __init__(self,text):
@@ -19,8 +18,7 @@ class Page(HTMLParser):
    ref=a.get('href',a.get('src'))
    if ref is not None:self.refs.append(ref)
    if tag=='img' and not a.get('alt'):self.errors.append('missing image alt')
-tracked=subprocess.check_output(['git','ls-files','-z','public/*.html'],cwd=root.parent).decode().split('\0')
-pages={root.parent/name:Page((root.parent/name).read_text()) for name in tracked if name}
+pages={p:Page(p.read_text()) for p in sorted(root.glob('*.html'))}
 errors=[]
 for file,page in pages.items():
  errors.extend(f'{file.name}: {x}' for x in page.errors)
