@@ -50,17 +50,17 @@
     "slug": "tym",
     "name": "TYM Bus",
     "tag": "HMI · Mobility",
-    "summary": "An intuitive foundation for electric bus infotainment.",
-    "headline": "An intuitive foundation for electric bus infotainment.",
+    "summary": "Navigation, vehicle alerts, and equipment controls for an electric bus.",
+    "headline": "Designing the driver console for an electric bus",
     "cover": "assets/TYM-Bus/Frame 1.png",
     "category": "product",
     "section_title": "Clarity in the driver’s seat.",
     "challenge_title": "Organize a complex onboard system.",
     "approach_title": "A UX foundation built for collaboration.",
-    "outcome_label": "DESIGN OUTPUT",
-    "overview": "This project presents an overview of a research-driven UX design approach for an electric bus infotainment system, covering benchmarking, information structuring, wireframing, and cross-functional collaboration with engineering teams.",
-    "brief": "This project was initiated based on a client brief requesting a new infotainment system for an electric bus platform.\nThe UX scope included requirement analysis, competitive benchmarking, information structure design, and interaction flow definition, with the outcome supporting UI design, engineering development, and client review.",
-    "solution": "My UX scope covered requirement analysis, competitive benchmarking, information architecture, and interaction flow definition. I developed wireframes and worked across UX, UI, engineering, and project management to connect daily operational needs with implementation requirements.",
+    "outcome_label": "DESIGN HANDOFF",
+    "overview": "The TYM electric bus center display brings routine controls, vehicle messages, and dedicated equipment functions into one interface.",
+    "brief": "Drivers need navigation and familiar controls on Home, with a way to review vehicle messages and reach equipment controls when needed. The console needed clear places for each of these tasks.",
+    "solution": "I analyzed requirements, defined the information architecture and interaction flows, and created UX wireframes. I kept navigation as the main Home view, grouped common controls beside it, and separated brief vehicle alerts from details in the notification dropdown. I worked with UI, engineering, and project management on the handoff.",
     "meta": [
       [
         "Role",
@@ -81,34 +81,36 @@
     ],
     "year": "2025",
     "images": [
-      "assets/TYM-Bus/Frame 2.png",
-      "assets/TYM-Bus/Frame 3.png",
-      "assets/TYM-Bus/Frame 11.png",
-      "assets/TYM-Bus/Frame 13.png",
-      "assets/TYM-Bus/Frame 14.png",
-      "assets/TYM-Bus/Frame 15.png",
-      "assets/TYM-Bus/Frame 16.png",
-      "assets/TYM-Bus/Frame 20.png",
-      "assets/TYM-Bus/tym-flow.png",
-      "assets/TYM-Bus/Frame out.png"
+      "assets/tym-handoff/board-02.jpg",
+      "assets/tym-handoff/board-03.jpg",
+      "assets/tym-handoff/board-04.jpg",
+      "assets/tym-handoff/board-05.jpg",
+      "assets/tym-handoff/board-06.jpg"
     ],
-    "outcome": "Information architecture, interaction flows, and UX wireframes to support UI design, engineering development, and client review."
+    "outcome": "The visual UI retained the wireframe’s split between common controls and navigation. Whether drivers can reliably find alert details remains a question for usability testing.",
+    "captions": [
+      "Three driver tasks on one console: routine controls, vehicle messages, and equipment functions.",
+      "Navigation anchors Home, with common controls alongside it and vehicle status above.",
+      "The same illustrative fault code appears in a brief alert and in the notification dropdown with more detail.",
+      "A1–A4 shortcuts sit on Home, while cameras and related equipment have a dedicated control page.",
+      "The Home wireframe and visual UI show the same split between common controls and navigation."
+    ]
   },
   {
     "slug": "dual-side",
     "name": "Dual-Side Display",
     "tag": "HMI · Aviation",
-    "summary": "One display. Two perspectives. A more considered cabin experience.",
-    "headline": "One display. Two perspectives. A more considered cabin experience.",
-    "cover": "assets/Dual-Side/Dual Side-cover.jpg",
+    "summary": "Independent passenger and crew views on one cabin display.",
+    "headline": "One cabin display for passenger and crew service",
+    "cover": "assets/previews/dual-side.jpg",
     "category": "product",
     "section_title": "A shared surface. Independent experiences.",
     "challenge_title": "Connect crew and passenger without interrupting the cabin.",
     "approach_title": "Designing across software and hardware.",
-    "outcome_label": "EXHIBITED",
-    "overview": "Exhibited at Touch Taiwan 2025 — presented as a key example of AUO’s luxury adaptive display technology for aviation and smart mobility.",
-    "brief": "The Dual-Side Display is an interactive Micro LED panel designed for first-class airplane cabins, allowing flight attendants and passengers to share one physical screen with two independent viewing sides. It enables silent, synchronized service interactions while maintaining privacy and luxury. The product was showcased at Touch Taiwan 2025 as part of AUO’s next-generation adaptive display lineup.",
-    "solution": "I was responsible for the UX design and hardware-software integration—defining the dual-user experience, mapping crew-to-passenger flows, and directing interface logic, optical testing, and demo preparation for the Touch Taiwan 2025 exhibition.",
+    "outcome_label": "TOUCH TAIWAN 2025",
+    "overview": "This AUO Micro LED concept places two independent views on a shared display between a first-class passenger suite and the aisle.",
+    "brief": "A single image can appear mirrored on the opposite side. Passenger and crew needed readable, independent views for meal service, with transparency retained on the passenger side when resting or waiting for help.",
+    "solution": "I mapped passenger and crew meal service flows and defined paired interface states for meal selection, assistance requests, and order confirmation. I specified when the passenger side would be transparent and when the crew side would show a locked screen or an assistance request.",
     "meta": [
       [
         "Role",
@@ -129,11 +131,20 @@
     ],
     "year": "2025",
     "images": [
-      "assets/Dual-Side/Dual-Side-2.jpg",
-      "assets/Dual-Side/Dual-Side-3.jpg",
-      "assets/Dual-Side/Dual-Side-4.jpg"
+      "assets/dual-side-handoff/board-02.jpg",
+      "assets/dual-side-handoff/board-03.jpg",
+      "assets/dual-side-handoff/board-04.jpg",
+      "assets/dual-side-handoff/board-05.jpg",
+      "assets/dual-side-handoff/board-06.jpg"
     ],
-    "outcome": "Showcased at Touch Taiwan 2025 as part of AUO’s adaptive display lineup."
+    "outcome": "The concept was exhibited at Touch Taiwan 2025. The demo combined two 1280 × 720 views into a 2560 × 720 playback output. The materials document the prototype and exhibition, with no reported optical measurements or in-cabin usability results.",
+    "captions": [
+      "Cabin research: the passenger sits inside the suite and crew approaches from the aisle. Independent views address mirrored content on the reverse side.",
+      "One meal order connects two workflows: passenger customization and crew review.",
+      "The passenger can request help from the ordering screen. Crew receives the request, while the passenger view enters a transparent waiting state.",
+      "The state matrix shows when each side is transparent, opaque, or locked during rest, meal setup, and an assistance request.",
+      "Touch Taiwan 2025 demo playback paired two 1280 × 720 views in one 2560 × 720 output."
+    ]
   },
   {
     "slug": "evoke",
